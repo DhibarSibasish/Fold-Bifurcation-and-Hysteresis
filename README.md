@@ -24,12 +24,10 @@ code/
   exp2_slowing.py          critical slowing down
   exp3_sweeps.py           slow sweeps (interior and overload regimes), fluid ODE and CTMC
   gen_section7.py          fills the LaTeX template from results/*.json
-  section7_template.tex    text of the numerical section with placeholders
   run_all.sh               runs everything in order
   requirements.txt
 results/                   raw results (JSON); every number in the paper comes from here
 figs/                      figures (PDF for LaTeX, PNG for preview)
-sec_numerics_revised.tex   generated LaTeX of the numerical section
 ```
 
 ## Installation
@@ -81,7 +79,6 @@ The fluid limit is proved away from the saturation boundary `x0 = 0`. The satura
 
 ## Citation
 
-If you use this code, please cite the paper. A Zenodo DOI can be attached to a tagged release of this repository, and the paper's data availability statement should point to it.
 
 ## License
 
